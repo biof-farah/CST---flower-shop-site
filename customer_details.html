@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Secret Garden</title>
+    <link rel="icon" type="image/png" href="./images/SecretGardenLogo.png" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <!-- Bootstrap icons-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- jQuery UI CSS -->
+    <link rel="stylesheet" href="./css/jquery-ui.min.css" />
+    <!-- RateYo CSS -->
+    <link
+      href=" https://cdn.jsdelivr.net/npm/@rateyo/jquery@3.0.0-alpha.2/lib/iife/jquery.rateyo.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="fonts/material-icon/css/material-design-iconic-font.min.css"
+    />
+
+    <!-- Main css -->
+    <link rel="stylesheet" href="./css/style.css" />
+    <!-- Custom CSS -->
+
+    <!-- jQuery Library -->
+    <script src="./js/jq-3-7-1.js"></script>
+    <!-- jQuery UI Library -->
+    <script src="./js/jquery-ui.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <!-- RateYo JS -->
+    <script src="
+          https://cdn.jsdelivr.net/npm/@rateyo/jquery@3.0.0-alpha.2/lib/iife/jquery.rateyo.min.js
+    "></script>
+    <link rel="stylesheet" href="../css/cart.css" />
+    <script src="./js/cart.js" type="module"></script>
+    <script src="./js/login.js" type="module"></script>
+    <script src="./js/customer_details.js"></script>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary p-3">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+          <img src="./images/SecretGardenLogo.png" alt="Logo" class="logo" />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="./recent_page.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./product_page.html">products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">About us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Contact us</a>
+            </li>
+          </ul>
+          <form class="d-flex align-items-center gap-4 nav-icons">
+            <a href="#">
+              <i class="fa-solid fa-heart"></i>
+            </a>
+            <a href="./soppingcart_updated.html" class="cart-shopping"
+              ><i class="fa-solid fa-cart-shopping"></i
+            ></a>
+            <div class="cart-count"></div>
+            <li
+              class="nav-item dropdown d-flex gap-1 align-items-center login-component"
+            >
+              <a href="#" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-user"></i>
+                <ul class="dropdown-menu dropdown-menu-lg-end">
+                  <li>
+                    <a class="dropdown-item d-none" id="logout" href="#"
+                      >log out</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item" id="login" href="#">log in</a>
+                  </li>
+                  <li><hr class="dropdown-divider" /></li>
+                  <li>
+                    <a class="dropdown-item" id="settings" href="#">settings</a>
+                  </li>
+                </ul>
+              </a>
+            </li>
+            <!-- <span id="username"></span> -->
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container-fluid">
+      <form actionfn="/submit-order" method="post">
+        <!-- Customer Information -->
+        <h2 class="ms-4 font-monospace mt-3">Checkout</h2>
+        <br />
+        <h5 class="ms-4 font-monospace">Customer Information</h5>
+        <hr class="ms-4" />
+        <div class="row ms-4">
+          <div class="col-md-4 mb-3">
+            <label for="firstName">First name</label>
+            <input
+              type="text"
+              class="form-control"
+              id="firstName"
+              name="firstName"
+              placeholder="First name"
+              required
+            />
+          </div>
+          <div class="col-md-4 mb-3">
+            <label for="lastName">Last name</label>
+            <input
+              type="text"
+              class="form-control"
+              id="lastName"
+              name="lastName"
+              placeholder="Last name"
+              required
+            />
+          </div>
+          <div class="col-md-4 mb-3">
+            <label for="username">Username</label>
+            <div class="input-group">
+              <div class="input-group-prepend">
+                <span class="input-group-text" id="inputGroupPrepend2">@</span>
+              </div>
+              <input
+                type="text"
+                class="form-control"
+                id="username"
+                name="username"
+                placeholder="Username"
+                aria-describedby="inputGroupPrepend2"
+                required
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Address Information -->
+        <div class="row ms-4">
+          <div class="col-md-6 mb-3">
+            <label for="city">City</label>
+            <input
+              type="text"
+              class="form-control"
+              id="city"
+              name="city"
+              placeholder="City"
+              required
+            />
+          </div>
+          <div class="col-md-3 mb-3">
+            <label for="state">State</label>
+            <input
+              type="text"
+              class="form-control"
+              id="state"
+              name="state"
+              placeholder="State"
+              required
+            />
+          </div>
+          <div class="col-md-3 mb-3">
+            <label for="zip">Zip</label>
+            <input
+              type="text"
+              class="form-control"
+              id="zip"
+              name="zip"
+              placeholder="Zip"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="row ms-4">
+          <div class="col-md-6 mb-3">
+            <label for="address">Address</label>
+            <input
+              type="text"
+              class="form-control"
+              id="address"
+              name="address"
+              placeholder="1234 Main St*"
+              required
+            />
+          </div>
+          <div class="col-md-6 mb-3">
+            <label for="address2">Address 2</label>
+            <input
+              type="text"
+              class="form-control"
+              id="address2"
+              name="address2"
+              placeholder="Apartment, studio, or floor (optional)"
+            />
+          </div>
+
+          <div class="row">
+            <div class="mb-3">
+              <label for="phoneNumber">Phone Number</label>
+              <input
+                type="text"
+                class="form-control"
+                id="phoneNumber"
+                name="phoneNumber"
+                placeholder="Phone"
+                required
+              />
+            </div>
+          </div>
+
+          <!-- Additional Information -->
+          <br />
+          <div class="row">
+            <h5 class="font-monospace">Additional Information</h5>
+            <hr />
+            <textarea
+              class="form-control"
+              name="notes"
+              id="additional"
+              placeholder="Notes about your order, e.g. special notes for delivery"
+            ></textarea>
+          </div>
+          <div class="col-12 mt-3 mb-3 text-center">
+            <button
+              type="button"
+              class="btn btn-primary w-50"
+              onclick="nextPage()"
+              id="nextbtn"
+            >
+              Next
+            </button>
+          </div>
+        </div>
+
+        <div class="footer">
+          <!-- Footer -->
+          <footer
+            class="text-center text-white"
+            style="background-color: #3f51b5"
+          >
+            <!-- Grid container -->
+            <div class="container">
+              <!-- Section: Links -->
+              <section class="mt-5">
+                <!-- Grid row-->
+                <div class="row text-center d-flex justify-content-center pt-5">
+                  <!-- Grid column -->
+                  <div class="col-md-2">
+                    <h6 class="text-uppercase font-weight-bold">
+                      <a href="#!" class="text-dark">Home</a>
+                    </h6>
+                  </div>
+                  <!-- Grid column -->
+
+                  <!-- Grid column -->
+                  <div class="col-md-2">
+                    <h6 class="text-uppercase font-weight-bold">
+                      <a href="#!" class="text-dark">Products</a>
+                    </h6>
+                  </div>
+                  <!-- Grid column -->
+
+                  <!-- Grid column -->
+                  <div class="col-md-2">
+                    <h6 class="text-uppercase font-weight-bold">
+                      <a href="#!" class="text-dark">Contanct Us</a>
+                    </h6>
+                  </div>
+                  <!-- Grid column -->
+
+                  <!-- Grid column -->
+                  <div class="col-md-2">
+                    <h6 class="text-uppercase font-weight-bold">
+                      <a href="#!" class="text-dark">About Us</a>
+                    </h6>
+                  </div>
+                </div>
+                <!-- Grid row-->
+              </section>
+              <!-- Section: Links -->
+
+              <hr class="my-5 text-dark" />
+
+              <!-- Section: Text -->
+              <section class="mb-5">
+                <div class="row d-flex justify-content-center">
+                  <div class="col-lg-8">
+                    <p class="text-dark">
+                      Welcome to Secret Garden – your haven for unique gifts,
+                      handcrafted treasures, and beautiful blooms. Let us help
+                      you create unforgettable moments, one special detail at a
+                      time.
+                    </p>
+                    <p class="text-dark">
+                      © 2025 Secret Garden. All rights reserved.
+                    </p>
+                  </div>
+                </div>
+              </section>
+              <!-- Section: Text -->
+
+              <!-- Section: Social -->
+              <section class="text-center mb-5">
+                <a href="" class="text-dark me-4">
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="" class="text-dark me-4">
+                  <i class="fab fa-twitter"></i>
+                </a>
+                <a href="" class="text-dark me-4">
+                  <i class="fab fa-google"></i>
+                </a>
+                <a href="" class="text-dark me-4">
+                  <i class="fab fa-instagram"></i>
+                </a>
+              </section>
+              <!-- Section: Social -->
+            </div>
+            <!-- Grid container -->
+
+            <!-- Copyright -->
+            <div class="text-center p-3">
+              <span class="text-dark"> © 2025 Copyright: </span>
+              <a class="text-dark" href="#">secret-garden.com</a>
+            </div>
+            <!-- Copyright -->
+          </footer>
+          <!-- Footer -->
+        </div>
+      </form>
+    </div>
+  </body>
+</html>

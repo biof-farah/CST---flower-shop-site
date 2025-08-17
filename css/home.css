@@ -1,0 +1,260 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  height: 4rem;
+}
+.fa-cart-shopping,
+.fa-heart,
+.fa-user {
+  font-size: 1.5rem;
+  color: #202020;
+}
+.fa-cart-shopping:hover,
+.fa-heart:hover,
+.fa-user:hover {
+  color: #e67136;
+}
+.fa-cart-shopping {
+  position: relative;
+}
+/* .nav-icons {
+  display: flex;
+  justify-content: flex-end !important;
+  padding: 10px;
+} */
+/* #username {
+  margin-right: 20px;
+} */
+.cart-container {
+  position: relative;
+}
+.cart-count {
+  opacity: 0;
+  position: absolute;
+  top: -15px;
+  right: 5px;
+  background-color: #de8754;
+  color: white;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+}
+.logo {
+  width: 3rem;
+}
+.activeuser {
+  display: none;
+}
+.nav-link:link,
+.nav-link:visited {
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+.nav-link:hover {
+  color: #e67136 !important;
+}
+.hero-section {
+  min-height: 90vh;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)),
+    url(../images/herosection.jpeg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-section-inner {
+  width: 60%;
+  text-align: center;
+}
+#img {
+  position: absolute;
+  z-index: -1;
+  border-radius: 30%;
+  top: 70px;
+  left: 50px;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4/2;
+  object-fit: contain;
+  display: none;
+}
+.section2 div {
+  border-left: 2px solid #bf521c;
+}
+.section3 img {
+  border-radius: 50px 50px 0px 0px;
+}
+.section5 img {
+  border-radius: 50px 50px 0px 0px;
+}
+
+h1 {
+  letter-spacing: 2px;
+}
+/* .section5 div {
+  vertical-align: middle;
+  margin-top: 50px;
+} */
+.section5 {
+  background-color: #335130;
+  color: #fff;
+  padding: 2rem 0 0 1rem;
+}
+.section5 p {
+  color: #c2cbc1;
+}
+.section5 h3 {
+  color: #f0c0cd;
+}
+.head {
+  width: 60%;
+  margin: auto;
+}
+.card h2,
+h5,
+p {
+  letter-spacing: 2px;
+}
+
+.img-container {
+  width: 100%;
+  height: 200px;
+  background-color: #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.card-img-top {
+  width: 75%;
+}
+.card-title:link,
+.card-title:visited {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  height: 48px;
+  overflow: hidden;
+}
+.card-title:hover,
+.card-title:active {
+  color: #e67136;
+}
+
+.products .card-body,
+.product_best .card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#footer_p {
+  width: 60%;
+  margin: auto;
+}
+.section3 {
+  background-color: burlywood;
+}
+#up_arrow {
+  position: fixed;
+  bottom: 30px;
+  right: 10px;
+  background-color: #e67136;
+  border-radius: 50px;
+  width: 50px;
+  height: 50px;
+  display: none;
+}
+#up_arrow i {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+#testmon,
+#testmon2,
+#testmon3,
+#testmon4 {
+  border-left: 2px solid #bf521c;
+}
+.testimonial-author img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+.section7 {
+  background-color: burlywood;
+}
+#cart {
+  font-size: 40px;
+  margin: 5px;
+  color: #bf521c;
+}
+#f_btn1,
+#f_btn2,
+#f_btn3,
+#f_btn5 {
+  background-color: #17355e;
+  color: white;
+}
+.shop-btn {
+  background-color: #bf521c;
+  transition: all 0.3s;
+}
+.shop-btn a:link,
+.shop-btn a:visited {
+  color: #fff !important;
+  font-size: 1.4rem;
+  padding: 8px 20px;
+}
+.shop-btn:hover {
+  background-color: #e67136;
+  box-shadow: inset 0 0 0 2px #fff;
+}
+
+.btn-white:hover {
+  background-color: #e67136 !important;
+}
+.vavcol {
+  color: rgb(200, 201, 189) !important;
+  padding: 3px;
+}
+.vavcol:hover {
+  color: rgb(227, 228, 218) !important;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+.name {
+  width: 13%;
+}
+footer {
+  background-color: #f8f9fb !important;
+  color: #202020 !important;
+}
+
+@media only screen and (max-width: 768px) {
+  .vavcol:hover {
+    border: none;
+  }
+  .navbar {
+    height: auto;
+  }
+  .hero-section-inner {
+    width: 90%;
+  }
+  .hero-welcome {
+    font-size: 1rem;
+  }
+  .hero-title {
+    font-size: 1.2rem;
+    margin-bottom: 4rem;
+  }
+  .hero-text {
+    display: none;
+  }
+}

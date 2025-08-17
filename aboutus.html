@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - Flower Shop</title>
+    <link
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: Arial, sans-serif;
+      }
+      .hero {
+        background-image: url("../images/-1_orig.jpeg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        color: white;
+        vertical-align: middle;
+        margin-bottom: 30px;
+      }
+      .hero h1 {
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 1);
+        vertical-align: middle;
+        text-align: center;
+        font-size: 50px;
+        padding-top: 150px;
+      }
+      div img {
+        width: 90%;
+        vertical-align: middle;
+        margin-bottom: 20px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+      }
+      .hero p {
+        color: white;
+        background: rgba(0, 0, 0, 0.5);
+        margin-top: 150px;
+        height: 30px;
+        font-family: "Times New Roman", Times, serif;
+        padding-left: 7px;
+        font-size: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <h1>Secret Garden</h1>
+      <br />
+      <p>the perfect place to have floral perchase</p>
+    </header>
+    <br />
+    <br />
+
+    <div class="container mt-5">
+      <div class="row">
+        <div class="col-md-6">
+          <h2>Welcome to Our Flower Shop</h2>
+          <p>
+            We are passionate about flowers and committed to offering the finest
+            floral arrangements and gifts. Our shop provides beautiful,
+            high-quality flowers and exceptional service. Whether you need a
+            bouquet for a special occasion or just to brighten your day, we've
+            got you covered.
+          </p>
+          <p>
+            Our team of expert florists designs every bouquet with attention to
+            detail and a touch of love. We pride ourselves on creating unique
+            arrangements that delight our customers and make their moments more
+            memorable.
+          </p>
+          <hr />
+          <p>
+            have suggestion?<br />
+            we always welcome our clients' ideas and enhancemens, you can easily
+            contibute your opinion through our contact page
+          </p>
+          <button class="btn border border-black contact">contact us</button>
+        </div>
+        <div class="col-md-6">
+          <img src="../images/53fc3fa3251eee08f0332e663b171077.jpg" />
+        </div>
+      </div>
+      <br />
+      <h2>why choose us?</h2>
+      <p>
+        our shop chooses the finest of every speices and the most fresh pieces
+        to ever have for our clients<br />
+        we always insest on making our services most conveneite to the flowers
+        lovers
+      </p>
+      <br />
+      <br />
+      <div class="row">
+        <div class="col-md-6">
+          <img src="../images/a46537398ab5982cf20b65de3646b3dd.jpg" />
+        </div>
+        <div class="col-md-6">
+          <h2>Our Mission</h2>
+          <p>
+            Our mission is to spread happiness and beauty through our flowers.
+            We believe that flowers have the power to express emotions,
+            celebrate milestones, and create lasting memories. Our goal is to
+            provide our customers with the best floral experience, from
+            selecting the perfect blooms to delivering them with care.
+          </p>
+          <p>
+            We are dedicated to sustainability and sourcing flowers from local
+            growers whenever possible. Our commitment to quality and
+            eco-friendly practices ensures that our flowers are not only
+            beautiful but also responsibly sourced.
+          </p>
+          <button class="btn border border-black home">back to home</button>
+        </div>
+      </div>
+    </div>
+    <footer class="text-center mt-5">
+      <p>&copy; 2025 Secret Garden. All rights reserved.</p>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.6.0/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script>
+      $(".contact").click(function () {
+        window.location.href = "./contact-us.html";
+      });
+      $(".home").click(function () {
+        window.location.href = "./recent_page.html";
+      });
+    </script>
+  </body>
+</html>

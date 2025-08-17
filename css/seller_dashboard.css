@@ -1,0 +1,58 @@
+/* 
+      ******colors palette****
+        background-color : #F1F1F1
+        text-color : #202020
+        #7E909A
+        accent-color : #1C4E80
+        minus-color : #EA6A47
+        #A5D8DD
+        #0091D5
+      */
+.sidebar {
+  background-color: #fff;
+  padding: 20px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+}
+.dash-link {
+  text-decoration: none;
+  color: #202020;
+  font-size: 1.3rem;
+  padding: 10px;
+}
+.dash-link:hover {
+  color: #fff;
+  background-color: #0091d5;
+  border-radius: 10px;
+}
+.summary-card {
+  border-radius: 8px;
+  background-color: #ffffff;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+body {
+  background-color: #f1f1f1;
+  color: #202020;
+}
+#orders,
+#sales,
+#status {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  /* padding: 1rem; */
+  border-radius: 10px;
+}
+.ordered {
+  background-color: #0091d5;
+  color: #fff;
+  padding: 5px;
+  border-radius: 8px;
+}
+.pending {
+  background-color: #ea6a47;
+  color: #fff;
+  padding: 5px;
+  border-radius: 8px;
+}

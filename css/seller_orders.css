@@ -1,0 +1,31 @@
+body {
+  background-color: #f1f1f1;
+  color: #202020;
+}
+.sidebar {
+  background-color: #fff;
+  padding: 20px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  height: 100vh;
+}
+.dash-link {
+  text-decoration: none;
+  color: #202020;
+  font-size: 1.3rem;
+  padding: 10px;
+}
+.dash-link:hover {
+  color: #fff;
+  background-color: #0091d5;
+  border-radius: 10px;
+}
+
+@media screen and (max-width: 768px) {
+  .sidebar {
+    height: auto;
+  }
+  .dash-link {
+    display: block;
+    padding: 10px 0;
+  }
+}

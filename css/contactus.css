@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .contact-header h1 {
+    margin: 0;
+  }
+  .form-section {
+    margin-top: 20px;
+    
+  }
+  .map-container {
+    margin-top: 20px;
+    height: 400px;
+  }
+.contact-header {
+  background-color: #007bff; 
+  color: #fff; 
+  padding: 20px 0;
+  text-align: left;
+  display: flex; 
+  flex-wrap: wrap;
+}
+
+.contact-header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.contact-header p {
+  margin: 5px 0 0;
+  font-size: 16px;
+}
+
+.contact-header .btn-home {
+  background-color: #f8f9fa; 
+  color: #007bff;
+  border: 1px solid #007bff; 
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 25px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  white-space: nowrap; 
+}
+
+.contact-header .btn-home:hover {
+  background-color: #e2e6ea; 
+  transform: scale(1.05);
+}
+
+.contact-header .btn-home:active {
+  background-color: #d6d8db;
+}
+@media (max-width: 768px) {
+  .contact-header {
+    flex-direction: column; 
+    text-align: center; 
+  }
+  .contact-header .btn-home {
+    margin-top: 15px; 
+  }
+}

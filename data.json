@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "title": "gypsophile",
+    "price": 35,
+    "description": "Gypsophile, also known as Baby's Breath, is a delicate and elegant flowering plant that adds a light and airy touch to any bouquet or arrangement. Its tiny white blossoms create a soft, cloud-like effect, making it a favorite among florists and designers.",
+    "category": "Classic Flowers",
+    "image": "images/b7ec6cc5a6c2b67f565632c3d853bb87.jpg",
+    "rating": {
+      "rate": 4.3,
+      "count": 134
+    },
+    "quantity": 1,
+    "inStock": true,
+    "stock": 65,
+    "views": 0
+  },
+  {
+    "id": 7,
+    "title": "white lilies",
+    "price": 70,
+    "description": "White lilies are timeless flowers symbolizing purity, renewal, and elegance. Their stunning, trumpet-shaped blooms and gentle fragrance make them a popular choice for weddings, funerals, and other special occasions.",
+    "category": "Classic Flowers",
+    "image": "images/4f7767d3095582974bb641374d7c635a.jpg",
+    "rating": {
+      "rate": 4.2,
+      "count": 142
+    },
+    "quantity": 1,
+    "inStock": true,
+    "stock": 91,
+    "views": 0
+  },
+  {
+    "id": 9,
+    "title": "white tulip",
+    "price": 65,
+    "description": "White tulips are a refined and classic choice, symbolizing respect, purity, and forgiveness. Their clean and simple appearance makes them ideal for minimalist and elegant floral arrangements.",
+    "category": "Classic Flowers",
+    "image": "images/493022d455070861e46d7298036190a4.jpg",
+    "rating": {
+      "rate": 3.0,
+      "count": 98
+    },
+    "quantity": 1,
+    "inStock": true,
+    "stock": 60,
+    "views": 0
+  },
+  {
+    "id": 2,
+    "title": "sunflower",
+    "price": 50,
+    "description": "Sunflowers are iconic and vibrant flowers that symbolize happiness, vitality, and adoration. Their large, golden petals and bold brown centers make them an eye-catching addition to any floral arrangement, brightening up spaces with their cheerful presence.",
+    "category": "Bright Flowers",
+    "image": "images/ff3f93f336bd451bb593dc436f856250.jpg",
+    "rating": {
+      "rate": 4.7,
+      "count": 289
+    },
+    "quantity": 1,
+    "inStock": true,
+    "stock": 85,
+    "views": 0
+  },
+  {
+    "id": 8,
+    "title": "daisies",
+    "price": 35,
+    "description": "Daisies are simple yet charming flowers known for their bright and cheerful appearance. With their white petals and yellow centers, they represent innocence, hope, and the joy of springtime.",
+    "category": "Bright Flowers",
+    "image": "images/bab21080695614245d66d223f21fb0b0.jpg",
+    "rating": {
+      "rate": 4.5,
+      "count": 305
+    },
+    "quantity": 1,
+    "inStock": true,
+    "stock": 80,
+    "views": 0
+  },
+  {
+    "id": 12,
+    "title": "orange marigold",
+    "price": 25,
+    "description": "Orange marigolds are vibrant flowers that bring warmth and energy to any arrangement. They are commonly used in festive decorations and ceremonies.",
+    "category": "Bright Flowers",
+    "image": "images/14.jpg",
+    "rating": {
+      "rate": 4.2,
+      "count": 280
+    },
+    "quantity": 1,
+    "inStock": true,
+    "stock": 85,
+    "views": 0
+  },
+  {
+    "id": 14,
+    "title": "yellow daffodil",
+    "price": 30,
+    "description": "Yellow daffodils are cheerful and sunny flowers symbolizing new beginnings and prosperity. They are a popular choice for springtime decorations.",
+    "category": "Bright Flowers",
+    "image": "images/13.jpg",
+    "rating": {
+      "rate": 4.4,
+      "count": 150
+    },
+    "quantity": 1,
+    "inStock": true,
+    "stock": 65,
+    "views": 0
+  },
+  {
+    "id": 20,
+    "title": "yellow sunflower",
+    "price": 55,
+    "description": "Yellow sunflowers are iconic flowers that symbolize positivity and vitality. Their bright yellow petals make them a cheerful addition to any bouquet or arrangement.",
+    "category": "Bright Flowers",
+    "image": "images/11.jpg",
+    "rating": {
+      "rate": 4.7,
+      "count": 320
+    },
+    "quantity": 1,
+    "inStock": true,
+    "stock": 80,
+    "views": 0
+  },
+  {
+    "id": 3,
+    "title": "lavender",
+    "price": 45,
+    "description": "Lavender is a highly aromatic and visually stunning flower known for its calming properties and vibrant purple hues. Often used in sachets, oils, and as a decorative plant, lavender creates a soothing and elegant ambiance wherever it is placed.",
+    "category": "Exotic Flowers",
+    "image": "images/86a31d3cb3fa79fd75548b8de4e1a826.jpg",
+    "rating": {
+      "rate": 3.5,
+      "count": 78
+    },
+    "quantity": 1,
+    "inStock": true,
+    "stock": 73,
+    "views": 0
+  },
+  {
+    "id": 5,
+    "title": "Delphinium",
+    "price": 40,
+    "description": "Delphiniums are tall and graceful flowers known for their striking blue, purple, or white hues. Often used in large arrangements, they bring height, drama, and a sense of natural elegance to any floral display.",
+    "category": "Exotic Flowers",
+    "image": "images/d48ec62747765456a4f55063f3e4825c.jpg",
+    "rating": {
+      "rate": 4.8,
+      "count": 326
+    },
+    "quantity": 1,
+    "inStock": true,
+    "stock": 79,
+    "views": 0
+  },
+  {
+    "id": 15,
+    "title": "purple iris",
+    "price": 60,
+    "description": "Purple irises are striking and elegant flowers that represent wisdom, royalty, and hope. They are perfect for sophisticated and artistic arrangements.",
+    "category": "Exotic Flowers",
+    "image": "images/17.jpeg",
+    "rating": {
+      "rate": 4.7,
+      "count": 330
+    },
+    "quantity": 1,
+    "inStock": true,
+    "stock": 78,
+    "views": 0
+  },
+  {
+    "id": 19,
+    "title": "white orchid",
+    "price": 80,
+    "description": "White orchids are exotic and sophisticated flowers that symbolize elegance, beauty, and strength. They are often used in luxurious and artistic arrangements.",
+    "category": "Exotic Flowers",
+    "image": "images/20.jpg",
+    "rating": {
+      "rate": 4.8,
+      "count": 360
+    },
+    "quantity": 1,
+    "inStock": true,
+    "stock": 65,
+    "views": 0
+  },
+  {
+    "id": 4,
+    "title": "purple tulip",
+    "price": 65,
+    "description": "Purple tulips are elegant and sophisticated flowers that embody royalty and admiration. Their deep, rich color and graceful shape make them perfect for arrangements that seek to convey a sense of luxury and refinement.",
+    "category": "Bold Flowers",
+    "image": "images/3fc7215a989943d3c5ec2bc7b205ccb1.jpg",
+    "rating": {
+      "rate": 2.9,
+      "count": 110
+    },
+    "quantity": 1,
+    "inStock": true,
+    "stock": 58,
+    "views": 0
+  },
+  {
+    "id": 13,
+    "title": "blue hydrangea",
+    "price": 55,
+    "description": "Blue hydrangeas are large and lush flowers that symbolize gratitude and understanding. Their soft blue hue is perfect for soothing and calming arrangements.",
+    "category": "Bold Flowers",
+    "image": "images/18.jpeg",
+    "rating": {
+      "rate": 4.5,
+      "count": 190
+    },
+    "quantity": 1,
+    "inStock": true,
+    "stock": 75,
+    "views": 0
+  },
+  {
+    "id": 17,
+    "title": "green chrysanthemum",
+    "price": 35,
+    "description": "Green chrysanthemums are unique flowers that symbolize vitality and rejuvenation. Their vibrant color adds a fresh and lively touch to arrangements.",
+    "category": "Bold Flowers",
+    "image": "images/16.jpg",
+    "rating": {
+      "rate": 4.3,
+      "count": 170
+    },
+    "quantity": 1,
+    "inStock": true,
+    "stock": 72,
+    "views": 0
+  },
+  {
+    "id": 18,
+    "title": "red gerbera",
+    "price": 50,
+    "description": "Red gerberas are bold and radiant flowers symbolizing passion and energy. They are ideal for creating vibrant and eye-catching floral displays.",
+    "category": "Bold Flowers",
+    "image": "images/18.jpeg",
+    "rating": {
+      "rate": 4.9,
+      "count": 400
+    },
+    "quantity": 1,
+    "inStock": true,
+    "stock": 95,
+    "views": 0
+  },
+  {
+    "id": 6,
+    "title": "forget me not-Myosotis",
+    "price": 45,
+    "description": "Forget-Me-Not, or Myosotis, is a small and charming blue flower that symbolizes remembrance and true love. Its delicate blossoms make it a meaningful and beautiful choice for floral gifts or memorial arrangements.",
+    "category": "Bold Flowers",
+    "image": "images/206bb1dca88c3f46e23842af4685363.jpg",
+    "rating": {
+      "rate": 3.7,
+      "count": 215
+    },
+    "quantity": 1,
+    "inStock": true,
+    "stock": 50,
+    "views": 0
+  },
+  {
+    "id": 10,
+    "title": "pink lilies",
+    "price": 70,
+    "description": "Pink lilies are delicate and graceful flowers that symbolize admiration, love, and gratitude. Their soft pink hues and enchanting fragrance make them a beautiful choice for romantic or celebratory arrangements.",
+    "category": "Romantic Flowers",
+    "image": "images/c6a2aff4b77944165d7ae9941f8b9ec.jpg",
+    "rating": {
+      "rate": 4.9,
+      "count": 482
+    },
+    "quantity": 1,
+    "inStock": true,
+    "stock": 88,
+    "views": 0
+  },
+  {
+    "id": 11,
+    "title": "red roses",
+    "price": 75,
+    "description": "Red roses are a timeless classic symbolizing love, passion, and beauty. They are the ultimate expression of romance and elegance.",
+    "category": "Romantic Flowers",
+    "image": "images/12.jpg",
+    "rating": {
+      "rate": 4.8,
+      "count": 345
+    },
+    "quantity": 1,
+    "inStock": true,
+    "stock": 90,
+    "views": 0
+  },
+  {
+    "id": 16,
+    "title": "pink carnation",
+    "price": 40,
+    "description": "Pink carnations are delicate and charming flowers that symbolize gratitude and admiration. They are often used in bouquets to convey heartfelt emotions.",
+    "category": "Romantic Flowers",
+    "image": "images/15.jpg",
+    "rating": {
+      "rate": 4.6,
+      "count": 290
+    },
+    "quantity": 1,
+    "inStock": true,
+    "stock": 88,
+    "views": 0
+  }
+]

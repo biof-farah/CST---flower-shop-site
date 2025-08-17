@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Font Size</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/font-size.js"></script>
+    <link rel="stylesheet" href="./css/font-size.css">
+</head>
+<body>
+    <section class="container-fluid m-0">
+        <div class="row">
+            <!-- Sidebar -->
+            <aside class="col-12 col-md-3 p-0 bg-dark">
+                <nav class="side-bar">
+                    <div class="d-flex flex-column p-3 gap-3 sidebar-links text-white">
+                        <h4 class="text-white w-100">Admin Settings</h4>
+                        <a href="admin-dashboard.html" class="text-decoration-none text-white">Dashboard</a>
+                        <a href="Reset-password.html" class="text-decoration-none text-white">Reset Password</a>
+                        <a href="admin_manage_font_size.html" class="text-decoration-none text-white">Font Size Control</a>
+                    </div>
+                </nav>
+            </aside>
+
+            <!-- Font Size Control Form -->
+            <div class="col-12 col-md-9 d-flex align-items-center justify-content-center p-4">
+                <div class="card w-100" style="max-width: 600px;">
+                    <div class="card-body">
+                        <h2 class="card-title text-center">Font Size Control</h2>
+                        <form id="font-size-form">
+                            <div class="mb-3">
+                                <label for="font-size-select" class="form-label">Select Font Size:</label>
+                                <select id="font-size-select" name="font-size" class="form-select" required>
+                                    <option value="small">Small</option>
+                                    <option value="medium">Medium</option>
+                                    <option value="large">Large</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Apply Font Size</button>
+                        </form>
+                        <p id="success-message" class="d-none mt-3 text-success text-center">Font size updated successfully!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

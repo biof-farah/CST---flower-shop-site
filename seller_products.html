@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products</title>
+    <link rel="icon" type="image/png" href="./images/SecretGardenLogo.png" />
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <!-- Bootstrap icons-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- jQuery UI CSS -->
+    <link rel="stylesheet" href="./css/jquery-ui.min.css" />
+    <!-- RateYo CSS -->
+    <link
+      href=" https://cdn.jsdelivr.net/npm/@rateyo/jquery@3.0.0-alpha.2/lib/iife/jquery.rateyo.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="fonts/material-icon/css/material-design-iconic-font.min.css"
+    />
+
+    <!-- Main css -->
+    <link rel="stylesheet" href="./css/seller_products.css" />
+    <!-- jQuery Library -->
+    <script src="./js/jq-3-7-1.js"></script>
+    <!-- jQuery UI Library -->
+    <script src="./js/jquery-ui.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <!-- RateYo JS -->
+    <script src="
+          https://cdn.jsdelivr.net/npm/@rateyo/jquery@3.0.0-alpha.2/lib/iife/jquery.rateyo.min.js
+    "></script>
+    <!-- Custom JS Files -->
+    <script src="./js/seller_products.js" type="module"></script>
+  </head>
+  <body>
+    <section class="container-fluid">
+      <div class="row vh-100">
+        <div class="col-lg-2 sidebar" id="sidebar">
+          <ul
+            class="nav flex-column gap-5 justify-content-between align-items-center align-items-lg-start"
+          >
+            <li class="dash-item">
+              <a href="./dashboard.html" class="dash-link"
+                ><span class="icon"
+                  ><i class="fa-solid fa-chart-simple"></i
+                ></span>
+                Dashboard</a
+              >
+            </li>
+            <li class="dash-item">
+              <a href="#" target="_self" class="dash-link"
+                ><i class="fa-solid fa-cart-plus"></i> Products</a
+              >
+            </li>
+            <li class="dash-item">
+              <a href="seller-orders.html" target="_self" class="dash-link"
+                ><i class="fa-solid fa-cart-plus"></i>Add Products</a
+              >
+            </li>
+          </ul>
+        </div>
+        <main class="col-lg-9">
+          <div class="container p-3">
+            <h2 class="text-center m-3">Manage Products</h2>
+            <div class="d-flex justify-content-center align-items-center m-4">
+              <input
+                type="text"
+                name="search"
+                id="search-bar"
+                class="form-control"
+                placeholder="Search by ID or Title"
+                aria-label="Search"
+              />
+            </div>
+            <nav>
+              <div class="nav nav-tabs" id="nav-tab" role="tablist">
+                <button
+                  class="nav-link active"
+                  id="products-tab"
+                  type="button"
+                  role="tab"
+                  aria-selected="true"
+                >
+                  Products
+                </button>
+              </div>
+            </nav>
+            <div id="data-container" class="mt-3"></div>
+            <nav aria-label="Pagination">
+              <ul class="pagination pagination-sm justify-content-center"></ul>
+            </nav>
+          </div>
+        </main>
+      </div>
+    </section>
+  </body>
+</html>

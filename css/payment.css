@@ -1,0 +1,53 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  height: 4rem;
+}
+.checkout-container {
+  padding: 1.5rem 3rem;
+}
+.payment-form {
+  background-color: #fff;
+  padding: 2rem;
+}
+.payment-method {
+  cursor: pointer;
+  background-color: #e9e9e9;
+}
+.active {
+  border: 2px solid #007bff !important;
+}
+.summary {
+  background-color: #fff;
+  padding: 1rem;
+}
+.edit-summary {
+  color: blue;
+}
+.fa-pencil {
+  color: #a8a8a8;
+}
+.address {
+  background-color: #fff;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+.fa-cart-shopping {
+  position: relative;
+}
+.cart-count {
+  opacity: 0;
+  position: absolute;
+  top: 4px;
+  right: 79px;
+  background-color: #de8754;
+  color: white;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+}

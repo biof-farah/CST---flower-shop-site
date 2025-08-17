@@ -1,0 +1,154 @@
+body {
+  background-color: #f8f8f8;
+}
+.img-container {
+  width: 100%;
+  height: 200px;
+  background-color: #fafafa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* .img-container img {
+} */
+.card-container {
+  min-height: 70vh;
+}
+.card {
+  box-shadow: 0 0 10px rgba(219, 135, 90, 0.15);
+  position: relative;
+}
+.img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.card-img-top {
+  width: 75%;
+  aspect-ratio: 1;
+}
+.card-title {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  height: 48px;
+  overflow: hidden;
+  text-align: center;
+}
+.card-title:link,
+.card-title:visited {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  height: 48px;
+  overflow: hidden;
+}
+.card-title:hover,
+.card-title:active {
+  color: #e67136;
+}
+.card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* .btn-outline-success {
+  border-radius: 100px !important;
+} */
+.navbar {
+  display: flex;
+  align-items: center;
+  height: 4rem;
+}
+.fa-cart-shopping {
+  position: relative;
+}
+.cart-container {
+  position: relative;
+}
+.cart-count {
+  opacity: 0;
+  position: absolute;
+  top: -15px;
+  right: 5px;
+  background-color: #de8754;
+  color: white;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+}
+.btn-primary {
+  border-radius: 100px !important;
+}
+.activeuser {
+  display: none;
+}
+.name {
+  width: 9%;
+}
+.hidden {
+  display: none;
+}
+.buttonp,
+.buttonm {
+  cursor: pointer;
+}
+.not-found {
+  background-image: url("../images/not-found.jpg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.fa-cart-shopping {
+  position: relative;
+}
+.fa-cart-shopping,
+.fa-heart,
+.fa-user {
+  font-size: 1.5rem;
+  color: #202020;
+}
+.fa-cart-shopping:hover,
+.fa-heart:hover,
+.fa-user:hover {
+  color: #e67136;
+}
+.logo {
+  width: 3rem;
+}
+
+.nav-link:link,
+.nav-link:visited {
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+.nav-link:hover {
+  color: #e67136 !important;
+}
+footer {
+  background-color: #f8f9fb !important;
+  color: #202020 !important;
+}
+.btn-white:hover {
+  background-color: #e67136 !important;
+}
+/***************************/
+/****media queries**********/
+/***************************/
+
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 768px) {
+  .card {
+    width: 20rem !important;
+    align-items: center !important;
+  }
+  .navbar {
+    height: auto;
+  }
+}

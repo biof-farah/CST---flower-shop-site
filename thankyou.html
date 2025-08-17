@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thank You</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <script type="text/javascript">
+      window.onload = function () {
+        // Push a new state to the history stack
+        history.pushState(null, null, window.location.href);
+
+        // Listen for back/forward navigation
+        window.onpopstate = function () {
+          // Prevent back navigation by pushing the state again
+          history.pushState(null, null, window.location.href);
+        };
+      };
+    </script>
+  </head>
+  <body>
+    <div class="thank-you-container">
+      <h1>Yay! Your Order is on its Way!</h1>
+      <p>
+        Thank you so much for choosing Secret Garden! Your beautiful flowers are
+        being prepared with love and care, and soon they’ll be blooming in your
+        home!
+      </p>
+      <button id="backToHome">Return to Home</button>
+    </div>
+
+    <script>
+      document
+        .getElementById("backToHome")
+        .addEventListener("click", function () {
+          window.location.href = "recent_page.html";
+        });
+    </script>
+  </body>
+</html>

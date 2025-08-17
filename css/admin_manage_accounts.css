@@ -1,0 +1,44 @@
+.side-bar {
+  background-color: #353a40;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.side-bar a {
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  transition: background-color 0.2s;
+  white-space: nowrap;
+}
+
+.side-bar a:hover {
+  background-color: #505861;
+}
+
+.side-bar .active {
+  background-color: #495057;
+}
+
+@media (max-width: 576px) {
+  .sidebar-links {
+    flex-direction: row !important;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .side-bar a {
+    flex: 1 1 auto;
+    text-align: center;
+  }
+  .side-bar {
+    height: auto;
+  }
+}
+.content {
+  padding: 20px;
+}
+.collapsible-content {
+  display: none;
+}
